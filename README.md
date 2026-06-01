@@ -43,7 +43,7 @@ Currently open to **Frontend Web Developer** roles.
 ## 📬 Let's Talk
 
 - 💼 [LinkedIn](https://linkedin.com/in/angga-prasetyo-68b5a21bb)
-- 💬 +6285894979242 (only accept whatsapp chat and whatsapp call after confirm it via whatsapp chat, suspicious/unknown call number will be auto blocked)
+- 💬 +6285894979242 (_IMPORTANT:_ **Only accept Whatsapp chat and Whatsapp call after confirm it via Whatsapp chat. Suspicious/unknown call number will be auto blocked**)
 - 📧 angga.flavoring448@passinbox.com
 
 ---
