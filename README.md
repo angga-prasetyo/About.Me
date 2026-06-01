@@ -34,9 +34,9 @@ Currently open to **Frontend Web Developer** roles.
 
 ## 🚀 Featured Projects
 
-| Project                                                                         | Description                                                                            | Stack                                                            |
-| ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
-| [React SPA Template](https://github.com/angga-prasetyo/template-react-spa-vite) | Template for SPA UI dashboard web app (mobile responsive) with React-Vite environment. | React, Vite, Ant Design, Sass, React Testing Library, Playwright |
+| Project                                                                         | Description                                                                                                                | Stack                                                                                |
+| ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| [React SPA Template](https://github.com/angga-prasetyo/template-react-spa-vite) | Template for SPA UI dashboard web app (mobile responsive) with React-Vite environment and mock REST API basic integration. | React, Vite, Ant Design, Sass, React Query, Axios, React Testing Library, Playwright |
 
 ---
 
